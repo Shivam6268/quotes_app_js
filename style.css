@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+
+.container {
+    padding: 40px;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    /* background-color:  green; */
+    background-image: url(https://images.pexels.com/photos/309724/pexels-photo-309724.jpeg);
+    /* background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230713/pngtree-glowing-binary-code-wall-with-random-numbers-in-digital-technology-3d-image_3860610.jpg); */
+    background-position: center;
+    background-size: cover;
+
+}
+
+.card {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(11px);
+    -webkit-backdrop-filter: blur(11px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+        inset 0 0 20px 10px rgba(255, 255, 255, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.8),
+            transparent);
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, 0.8),
+            transparent,
+            rgba(255, 255, 255, 0.3));
+}
+
+
+.timer{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+p {
+    margin: 10px 0px;
+}
+
+span{
+    border: 5px solid #fff;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    text-align: center;
+    padding-top: 7px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #eee;
+    border: none;
+    width: 100%;
+    font-weight: 800;
+    padding: 12px 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+}
+
+
+button:hover {
+    background-color: #c0baba;
+}
